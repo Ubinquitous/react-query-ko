@@ -62,10 +62,6 @@ await waitFor(() => expect(result.current.isSuccess).toBe(true));
 
 ## Turn off retries
 
-물론입니다! 아래는 요청하신 내용을 한국어로 번역한 것입니다.
-
----
-
 라이브러리는 기본적으로 세 번의 재시도와 지수 백오프를 적용합니다. 따라서 오류가 발생하는 쿼리를 테스트하려는 경우 테스트가 타임아웃될 가능성이 높습니다. 재시도를 끄는 가장 쉬운 방법은 `QueryClientProvider`를 사용하는 것입니다. 위의 예제를 확장해 보겠습니다:
 
 ```tsx
